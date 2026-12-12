@@ -23,7 +23,7 @@ TARGETS: tuple[tuple[str, str, str], ...] = (
     ("django", "https://github.com/django/django", "5.1.4"),
     ("pandas", "https://github.com/pandas-dev/pandas", "v2.2.3"),
     ("sympy", "https://github.com/sympy/sympy", "sympy-1.13.3"),
-    ("langgraph", "https://github.com/langchain-ai/langgraph", "1.1.9"),
+    ("langgraph", "https://github.com/langchain-ai/langgraph", "1.3.3"),
 )
 
 
