@@ -46,7 +46,7 @@ benchmarks = [
     "django==5.2.20",
     "pandas==2.3.3",
     "sympy==1.14.0",
-    "langgraph==1.1.10",
+    "langgraph==1.3.3",
 ]
 
 [tool.ruff]
